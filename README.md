@@ -1,5 +1,5 @@
 ## 1. Project Overview
-This project is part of M.Tech (Computer Science and Engineering – Big Data Analytics), Unit 3, Activity 2.
+This project is part of M.Tech (Computer Science and Engineering – Big Data Analytics).
 The objective is to compare Apache Spark RDD and DataFrame transformations and study their performance, caching, partitioning and execution behaviour.
 ## 2. Dataset
 - Dataset: Online Retail Dataset

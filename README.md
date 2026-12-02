@@ -44,11 +44,15 @@ The project includes:
 - Stored RDD Entries: 3
   
 Spark UI metrics were collected through the Spark UI REST API.
+
 ## 7. Repository Files
+
 - `RDD_DataFrame_Benchmarking.ipynb` – Complete implementation notebook
 - `FinalReportF.pdf` – Activity 2 final report
 - `Activity2_Supporting_Files.zip` – Performance graphs, CSV files, observations and exported results
+- `Spark UI Evidence.png` – Screenshot of Spark UI REST API metrics
 - `README.md` – Project documentation
+- 
 ## 8. How to Run
 1. Open the Jupyter Notebook using Google Colab.
 2. Run the notebook cells in sequence.
@@ -57,3 +61,5 @@ Spark UI metrics were collected through the Spark UI REST API.
 5. Review the generated graphs, CSV outputs and Spark UI observations.
 ## 9. Conclusion
 The experiment showed that DataFrame transformations performed faster than RDD transformations for the tested workload. Partitioning and caching experiments demonstrated the importance of performance tuning in Apache Spark.
+
+

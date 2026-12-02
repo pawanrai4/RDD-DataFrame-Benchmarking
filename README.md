@@ -52,7 +52,7 @@ Spark UI metrics were collected through the Spark UI REST API.
 - `Activity2_Supporting_Files.zip` – Performance graphs, CSV files, observations and exported results
 - `Spark UI Evidence.png` – Screenshot of Spark UI REST API metrics
 - `README.md` – Project documentation
-- 
+  
 ## 8. How to Run
 1. Open the Jupyter Notebook using Google Colab.
 2. Run the notebook cells in sequence.

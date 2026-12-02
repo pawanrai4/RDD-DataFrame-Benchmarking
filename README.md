@@ -54,7 +54,7 @@ Spark UI metrics were collected through the Spark UI REST API.
 - `README.md` – Project documentation
   
 ## 8. How to Run
-1. Open the Jupyter Notebook using Google Colab.
+1. Open the notebook in Google Colab.
 2. Run the notebook cells in sequence.
 3. Install the required PySpark package when prompted.
 4. Execute the transformations and performance experiments.

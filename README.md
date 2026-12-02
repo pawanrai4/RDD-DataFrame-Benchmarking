@@ -32,6 +32,7 @@ The project includes:
 | DataFrame Speed Advantage | Approximately 9.6 times |
 | Best Partition Count in Test | 4 |
 | Failed Spark Tasks | 0 |
+
 *Note: Performance values are specific to this Google Colab execution environment.*
 ## 6. Spark UI Monitoring
 - Total Stage Records: 106
@@ -41,6 +42,7 @@ The project includes:
 - Shuffle Read: 300,188 bytes
 - Shuffle Write: 296,929 bytes
 - Stored RDD Entries: 3
+  
 Spark UI metrics were collected through the Spark UI REST API.
 ## 7. Repository Files
 - `RDD_DataFrame_Benchmarking.ipynb` – Complete implementation notebook
